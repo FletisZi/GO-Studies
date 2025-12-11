@@ -233,3 +233,32 @@ Este é meu estudo avançado em Go — e também minha demonstração prática d
 
 # 🧬 Arquitetura Profissional
 
+
+📂 projeto
+│
+├── main.go # Inicialização do servidor
+│
+├── config/ # Configurações globais
+│ ├── database.go # Conexão Postgres + Pool
+│ └── env.go # Carregamento de variáveis ambiente
+│
+├── models/ # Estruturas de dados (GORM)
+│ ├── client.go
+│ └── user.go
+│
+├── handlers/ # Controllers HTTP
+│ ├── auth_handler.go
+│ ├── client_handler.go
+│ └── health.go
+│
+├── services/ # Lógica de negócio (Business layer)
+│ └── client_service.go
+│
+├── middleware/ # Middlewares customizados
+│ └── auth.go # JWT + Permissões
+│
+└── router/ # Sistema de rotas da API
+└── router.go
+```bash
+teste
+```
